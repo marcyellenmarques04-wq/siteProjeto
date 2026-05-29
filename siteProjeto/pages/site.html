@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <title>Enciclopédia da Terra Média</title>
+    <link rel="stylesheet" href="../issets/estilo.css">
+    <link rel="stylesheet" href="../issets/global.css">
+</head>
+<body>
+    <!--Inicio do header-->
+<header>
+  <div class="logo">
+    <a href="#Home" target="_blank"><img src="https://www.pngmart.com/files/3/Lord-of-The-Rings-Logo-PNG-File.png" width="220px" height="65px" alt="Logo"></a>
+  </div>
+  
+  <!-- Botão Hambúrguer (aparece apenas no celular) -->
+  <div class="header-right">
+  <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+  </div>
+  
+  <nav class="menu" id="menu">
+      <ul class="opcoes">
+          <li><a href="#Home">Home</a></li>
+          <li><a href="#Sobre">Sobre</a></li>
+          <li><a href="#TerraMedia">Enciclopédia</a></li>
+          <li><a href="obras.html">Obras</a></li>
+          <li><a href="filmes2.html">filmes</a></li>
+          <li><a href="jogos.html">Jogos</a></li>
+      </ul>
+
+     <!-- BOTÕES LOGIN -->
+<div class="login" id="area-login">
+    <a href="login.html">
+        <button class="btn-login">Entrar</button>
+    </a>
+
+    <a href="cadastro.html">
+        <button class="btn-cadastro">Cadastre-se</button>
+    </a>
+</div>
+
+<!-- USUÁRIO LOGADO -->
+<div class="usuario-logado" id="usuario-area">
+
+    <div class="usuario-info" onclick="toggleMenuUsuario()">
+        👤
+        <span id="usuario-header"></span>
+    </div>
+
+   <div class="menu-usuario" id="menu-usuario">
+    <span>Altere seus dados  👤</span>
+    <input type="text" id="novo-nome" placeholder="Novo nome">
+
+    <input type="email" id="novo-email" placeholder="Novo email">
+
+    <input type="password" id="nova-senha" placeholder="Nova senha">
+
+    <button onclick="salvarAlteracoes()">
+        Salvar alterações
+    </button>
+
+    <button onclick="logout()">
+        Sair
+    </button>
+
+</div>
+
+</div>
+<!---->
+  </nav>
+</div>
+</header>
+<!--Fim do header-->
+    <section id= "Home" class="home">
+
+    <div class="texto">
+    <h1>Olá, <br>Seja bem vindo </h1>
+    <p>O objetivo do site fazer você conhecer mais sobre o universo de O Senhor dos Anéis. <br>
+    Aqui você encontrará mais sobre o autor, os personagens do livro e <br>outras obras de J.R.R.Tolkien </p>
+    <a href="#TerraMedia"><button class="botao">Vamos começar🧝</button></a>
+    </div>
+  </section>
+
+    
+    <section id="Sobre" class="sobre">
+      
+
+        <div>
+        <h2>Sobre  o Autor:</h2>
+        <H4>Quem foi J.R.R.Tolkien?</H4>
+        <P>John Ronald Reuel Tolkien nasceu em 3 de janeiro de 1892 em Bloemfontein, na atual África do Sul. Ele se mudou para a Inglaterra com sua mãe e irmão após a morte de seu pai em 1896. Tolkien teve uma educação rica em literatura e linguística, estudando na Universidade de Oxford, onde se especializou em anglo-saxão e filologia.</P> <br>
+        <p>Tornou-se filólogo e professor universitário, tendo sido professor de anglo-saxão (e considerado um dos maiores especialistas do assunto) na Universidade de Oxford de 1925 a 1945, e de inglês e literatura inglesa na mesma universidade de 1945 a 1959. Mesmo precedido de outros célebres escritores de fantasia e ficção, tais como Júlio Verne, Edgar Rice Burroughs, E. R. Eddison e William Morris, devido à grande popularidade do seu trabalho, Tolkien ficou conhecido como o <em> "pai da moderna literatura fantástica" </em> e é amplamente considerado como um dos maiores e sem dúvida o mais bem sucedido autor da literatura fantástica de todos os tempos.</p>
+        <br><P><strong>Reconhecimento e Legado: </strong>
+        Tolkien foi nomeado Comendador da Ordem do Império Britânico em 1972 e suas obras foram traduzidas para mais de cinquenta idiomas, vendendo mais de 200 milhões de cópias em todo o mundo. Ele influenciou gerações de escritores e continua a ser uma figura central na literatura de fantasia.
+        Tolkien faleceu em 2 de setembro de 1973, mas seu legado vive através de suas obras, que continuam a encantar leitores e a inspirar adaptações cinematográficas e outras formas de mídia.</P>
+    </div>
+
+        <img src="https://causaoperaria.org.br/wp-content/uploads/2024/01/2019_16_tolkien-scaled-1.jpg" alt="J.R.R.Tolkien sentado na grama">
+    
+    </section>
+    
+
+ <!--começo da sessão carrossel-->
+    <section class="sessao">
+
+      <!--Começo do titulo-->
+      <div class="carousel-wrapper meu-carrossel" id="carrossel-fantasia">
+        <div class="title-container">
+    <span class="line"></span>
+    <span class="diamond">✧</span>
+  
+    <h2>Navegue pelo site: Escolha uma das seções abaixo</h2>
+  
+    <span class="diamond">✧</span>
+    <span class="line"></span>
+    </div>
+
+    <!--Fim do titulo-->
+        <div class="carousel">
+          
+          <section class="card" id="obras" data-url="obras.html" >
+            <a href="obras.html"  style="text-decoration: none; color: inherit;">
+            <div class="content">
+              
+              <h2>Obras</h2>
+              <span>Descubras outras obas de tolkien</span>
+            </div></a>
+          </section>
+
+            <section class="card" id="filmes" data-url="filmes2.html">
+              <a href="filmes2.html"  style="text-decoration: none; color: inherit;">
+                <div class="content">
+                    
+                    <h2>Filmes</h2>
+                    <span>Confira a ordem cronológica dos filmes de Tolkien.</span>
+                    
+                </div></a>
+            </section>
+        
+            <section class="card" id="jogos" data-url="jogos.html">
+              <a href="jogos.html"  style="text-decoration: none; color: inherit;">
+                <div class="content">
+                    
+                    <h2>Jogos</h2>
+                    <span>Confira jogos que forma inspirados na Terra Média</span>
+                </div></a>
+            </section>
+        
+
+        
+            <section class="card" id="quiz" data-url="quiz1.html" >
+              <a href="quiz1.html"  style="text-decoration: none; color: inherit;">
+                <div class="content">
+                    
+                    <h2>Quiz</h2>
+                    <span>Teste seus conhecimentos</span>
+                </div></a>
+            </section>
+
+
+                <section class="card" id="jogo-da-memoria" data-url="quiz2.html" >
+                  <a href="quiz2.html"  style="text-decoration: none; color: inherit;">
+                    <div class="content">
+                        
+                        <h2>Verdadeiro ou falso</h2>
+                        <span>Se divirta com um quiz de Verdadeiro ou falso</span>
+                    </div></a>
+                </section>
+
+            </div>
+
+            <button class="arrow prev" aria-label="Anterior">&#10094;</button>
+            <button class="arrow next" aria-label="Próximo">&#10095;</button>
+
+            <nav class="carousel-nav">
+                <a href="#obras"></a>
+                <a href="#filmes"></a>
+                <a href="#jogos"></a>
+                <a href="#quiz"></a>
+                <a href="#jogo-da-memoria"></a>
+              </nav>
+        </div>
+      </section>
+<!--fim da seção carrossel-->
+
+
+
+
+
+     </section>
+    <section id="TerraMedia" class="TerraMedia">
+        <!-- titulo da seção-->
+      <div class="title-container">
+        <span class="line"></span>
+        <span class="diamond">✧</span>
+      
+        <h2>ENCICLOPEDIA: A TERRA MÉDIA</h2>
+      
+        <span class="diamond">✧</span>
+        <span class="line"></span>
+      </div>
+      <!-- fim do titulo -->
+        <p class="t">PERSONAGENS PRINCIPAIS:</p>
+        <!-- inicio do flip card da seção-->
+        <div class="galeria-terra-media">
+
+            <div class="flip-container">
+              <input type="checkbox" id="card1" />
+              <label class="flipper" for="card1">
+                <div class="front">
+                  <img src="../img/frodo.jpg" alt="Frodo">
+                </div>
+                <div class="back">
+                  <h3>Frodo Bolseiro</h3>
+                  <p>é um hobbit da Comarca e o portador do Um Anel. Ele é corajoso, leal e altruísta, Frodo é uma figura que representa o heroísmo no cotidiano, e sua jornada até a Montanha da Perdição para destruir o Anel é central para a história.</p>
+                </div>
+              </label>
+            </div>
+          
+            <div class="flip-container">
+              <input type="checkbox" id="card2" />
+              <label class="flipper" for="card2">
+                <div class="front">
+                  <img src="../img/gandolfcard.jpg" alt="Gandalf">
+                </div>
+                <div class="back">
+                  <h3>Gandalf, o Cinzento</h3>
+                  <p>"é um Istari (mago) que desempenha o papel de mentor para muitos dos personagens principais. Sábio e poderoso, ele é fundamental na luta contra Sauron."</p>
+                </div>
+              </label>
+            </div>
+
+            <div class="flip-container">
+                <input type="checkbox" id="card3" />
+                <label class="flipper" for="card3">
+                  <div class="front">
+                    <img src="../img/argorn.jpg" alt="Gandalf">
+                  </div>
+                  <div class="back">
+                    <h3>Argorn:</h3>
+                    <p>"é o herdeiro do trono de Gondor e um dos guerreiros mais habilidosos da saga. Sua coragem, compaixão e sabedoria o tornam um dos principais protagonistas na luta contra Sauron."</p>
+                  </div>
+                </label>
+              </div>
+
+              <div class="flip-container">
+                <input type="checkbox" id="card4" />
+                <label class="flipper" for="card4">
+                  <div class="front">
+                    <img src="../img/arwen2.jpg" alt="Arwen">
+                  </div>
+                  <div class="back">
+                    <h3>Arwen</h3>
+                    <p>"é a filha mais nova de Elrond e Celebrían. Seus irmãos mais velhos são os gêmeos Elladan e Elrohir.  Aragorn em seu vigésimo ano conheceu Arwen pela primeira vez em Rivendell, onde vivia sob a proteção de Elrond."</p>
+                  </div>
+                </label>
+              </div>
+
+              <div class="flip-container">
+                <input type="checkbox" id="card5" />
+                <label class="flipper" for="card5">
+                  <div class="front">
+                    <img src="../img/legolas.avif" alt="Legolas">
+                  </div>
+                  <div class="back">
+                    <h3>legolas</h3>
+                    <p>"é um elfo da Floresta de Tonthel, conhecido por sua habilidade com o arco e flecha e sua agilidade sobrenatural."</p>
+                  </div>
+                </label>
+              </div>
+
+              <div class="flip-container">
+                <input type="checkbox" id="card6" />
+                <label class="flipper" for="card6">
+                  <div class="front">
+                    <img src="../img/galadriel.jpg" alt="Galadriel">
+                  </div>
+                  <div class="back">
+                    <h3>Galadriel</h3>
+                    <p>" é uma das mais influentes Elfas da Terra-média ela é <strong>Inteligente, destemida e persistente</strong>. Conhecida por sua aura etérea, Galadriel é admirada por muitos devido à sua sabedoria, à beleza e ao enorme poder."</p>
+                  </div>
+                </label>
+              </div>
+
+              <div class="flip-container">
+                <input type="checkbox" id="card7" />
+                <label class="flipper" for="card7">
+                  <div class="front">
+                    <img src="../img/1859635.jpg" alt="Galadriel">
+                  </div>
+                  <div class="back">
+                    <h3>Gimli</h3>
+                    <p>" é um anão, guerreiro destemido e membro da Sociedade do Anel. Ele traz humor e bravura à narrativa, e sua amizade com Legolas simboliza a união de diferentes raças na luta contra Sauron. </p>
+                  </div>
+                </label>
+              </div>
+
+              <div class="flip-container">
+                <input type="checkbox" id="card8" />
+                <label class="flipper" for="card8">
+                  <div class="front">
+                    <img src="https://i.pinimg.com/736x/4b/54/0f/4b540f2679671186d012aa78f98c5fd1.jpg" alt="Gamgi">
+                  </div>
+                  <div class="back">
+                    <h3>Samwise Gamgi</h3>
+                    <p>"Samwise Gamgee, o jardineiro leal de Hobbiton, transcendeu seu papel de mero companheiro em O Senhor dos Anéis para se tornar um dos personagens mais importantes e queridos da trilogia. </p>
+                  </div>
+                </label>
+              </div>
+
+              <div class="flip-container">
+                <input type="checkbox" id="card9" />
+                <label class="flipper" for="card9">
+                  <div class="front">
+                    <img src="https://miro.medium.com/v2/resize:fit:1400/1*5UsqCtYBAvWx2cxs89eCLQ.jpeg" alt="vilao">
+                  </div>
+                  <div class="back">
+                    <h3>Éowyn</h3>
+                    <p>"Ela é uma mulher da Casa de Eorl, de Rohan, e é conhecida por sua coragem e determinação. Ao longo da história, Éowyn enfrenta desafios significativos, como a envenenamento da mente de seu tio, Théoden, e a luta contra o Senhor dos Nazgûl.</p>
+                  </div>
+                </label>
+              </div>
+
+              <div class="flip-container">
+                <input type="checkbox" id="card10" />
+                <label class="flipper" for="card10">
+                  <div class="front">
+                    <img src="https://cdn.observatoriodocinema.com.br/2026/01/gollum-1536x768.jpg" alt="vilao">
+                  </div>
+                  <div class="back">
+                    <h3>Gollum</h3>
+                    <p>"Gollum foi uma vez um hobbit, chamado Sméagol, nascido no Vale do Anduim.Encontrou o Um Anel pescando O poder do Anel aumentou a vida de Sméagol, mas o deformou até deixá-lo irreconhecível.</p>
+                  </div>
+                </label>
+              </div>
+
+              <div class="flip-container">
+                <input type="checkbox" id="card11" />
+                <label class="flipper" for="card11">
+                  <div class="front">
+                    <img src="../img/vilao.jpg" alt="vilao">
+                  </div>
+                  <div class="back">
+                    <h3>Sauron</h3>
+                    <p>"é a força antagonista principal da trilogia, o Senhor das Trevas que busca recuperar o Um Anel para dominar a Terra Média. Sua presença é sentida em todo o enredo, mesmo que ele não apareça fisicamente. Sauron representa o mal absoluto e a corrupção do poder.</p>
+                  </div>
+                </label>
+              </div>
+
+              <div class="flip-container">
+                <input type="checkbox" id="card12" />
+                <label class="flipper" for="card12">
+                  <div class="front">
+                    <img src="https://br.web.img3.acsta.net/img/c8/ff/c8ff5d6b77b8bfdaf641670cb5d6cb0b.jpg" alt="vilao">
+                  </div>
+                  <div class="back">
+                    <h3>Saruman</h3>
+                    <p>"Dissimulado, astuto e disposto a tudo para por seus planos em prática, ele foi o responsável maior pela execução das Duas Torres, o que possibilitou uma nova investida de Sauron sobre a Terra-Média. </P>
+                </label>
+              </div>
+
+            </div>
+           <!--Fim do flip-card--> 
+           
+     
+      <!--Abaixo codigo de frases gandolf-->
+    
+<div class="gandalf-box">
+  <div id="frase-tolkien" class="balao-frase">
+      
+  </div>
+</div>
+    </section>
+    <!--Acima codigo de frases gandolf-->
+    
+
+    <section class="racas">
+     
+      <div class="carousel-wrapper meu-carrossel" id="carrossel-tecnico">
+        <!-- titulo da seção-->
+        <div class="title-container">
+          <span class="line"></span>
+          <span class="diamond">✧</span>
+         
+          <h2>RAÇAS</h2>
+        
+          <span class="diamond">✧</span>
+          <span class="line"></span>
+        </div>
+    
+        <!-- fim do titulo e inicio do carrossel-->
+        <div class="carousel">
+          
+            <section class=" race card" id="elfos">
+                <div class="content">
+                    <span>Os Primeiros Nascidos</span>
+                    <h2>ELFOS</h2>
+                    <p>Imortais, sábios e belos.</p>
+                </div>
+            </section>
+  
+            <section class="race card" id="homens">
+                <div class="content">
+                    <span>O segundo povo</span>
+                    <h2>HOMENS</h2>
+                    <p>Filhos de Ilúvatar, mortais.</p>
+                </div>
+            </section>
+  
+            <section class=" race card" id="anoes">
+                <div class="content">
+                    <span>Mestres da Pedra</span>
+                    <h2>ANÕES</h2>
+                    <p>Grandes ferreiros das montanhas.</p>
+                </div>
+            </section>
+  
+            <section class=" race card" id="hobbits">
+                <div class="content">
+                    <span>O Povo pequeno</span>
+                    <h2>HOBBITS</h2>
+                    <p>Amantes da paz e da boa comida.</p>
+                </div>
+            </section>
+  
+            <section class=" race card" id="magos">
+                <div class="content">
+                    <span>Maiar</span>
+                    <h2>MAGOS</h2>
+                    <p>Poderosos seres espirituais.</p>
+                </div>
+            </section>
+  
+            <section class=" race card" id="orcs">
+              <div class="content">
+                  <span>uruk</span>
+                  <h2>ORCS</h2>
+                  <ul>
+                  <p>retratados como soldados cruéis</p>
+                  <p>Servos de Morgoth/Sauron</p>
+                </ul>
+              </div>
+          </section>
+  
+  
+        </div>
+  
+        <button class="arrow prev" aria-label="Anterior">&#10094;</button>
+          <button class="arrow next" aria-label="Próximo">&#10095;</button>
+    
+            </div>
+        </section>
+
+
+  
+  <footer>
+    
+    TERRA MÉDIA © Todos os direitos reservados - 2026
+
+  </footer>
+  </div>
+  </section>
+  <script src="../javascript.js/site.js"></script>
+
+
+  
+</body>
+</html>

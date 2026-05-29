@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>filmes2</title>
+    <link rel="stylesheet" href="../issets/global.css">
+    <style>
+        
+        *{
+            border: 0;
+            padding: 0;
+            margin: 0;
+            outline: 0;
+            box-sizing: border-box;
+        }
+        html{
+            scroll-behavior: smooth;
+            margin: 0;
+        }
+        body{
+            background-color: #1A2B47;
+           
+            background-repeat: no-repeat;
+            font-family: serif;
+            color: #ffffff;
+            
+        }
+        h1{
+            text-align: center;
+            padding: 40px;
+        }
+
+        p
+        {
+         color: #ecf0f1;
+        font-size: 18px;
+        text-align: center;
+        margin-top: 15px;
+        max-width: 300px;
+        transition: color 0.3s ease;
+        line-height: 1.4;
+        
+        }
+        .container{
+            display: flex;
+            justify-content: center;
+            align-items: flex-start; 
+            gap: 30px;
+            flex-wrap: wrap; 
+            padding: 20px;
+            background-color: #142C44;
+            background-position: cover;
+            
+            
+            
+        }
+       .container1{
+        background-image: url(https://p4.wallpaperbetter.com/wallpaper/940/851/628/the-lord-of-the-rings-the-lord-of-the-rings-lord-of-the-rings-white-tree-of-gondor-wallpaper-preview.jpg);
+        background-position-x: center;
+        align-items: flex-start; 
+
+       }
+ 
+        .foto, .foto-serie{
+           display: flex;
+           flex-direction: column;
+           align-items: center;
+           gap: 30px;
+           padding: 40px;
+           cursor: pointer;
+           transition: border-color 0.3s ease;
+            
+        }
+        
+        .container a, .container1 a{
+        outline: none;
+        box-shadow: none; 
+        text-decoration: none;
+        }
+
+        .foto img {
+        width: 300px;
+        height: 430px;
+        border-radius: 5px;
+        border: 4px solid #ffffff; 
+        transition: border-color 0.3s ease;
+        object-fit: cover;
+    }
+    .foto-serie img{
+             width: 590px;
+             height: 350px;
+            border-radius: 5px;
+            border: 2px solid grey;
+            transition: border-color 0.3s ease;
+            object-fit: cover;
+    }
+
+    
+    
+
+    .foto-serie img:hover, .foto:hover img {
+        border-color: #b3a52cd9; 
+    }
+    .foto:hover p, .foto-serie:hover p {
+        color:#b3a52cd9; 
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+    .foto-serie a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .txt-serie {
+        max-width: 590px;
+        width: 100%;
+    }
+    .title-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: #2C3E50;
+    background: linear-gradient(to right, transparent);
+    padding: 30px;
+
+
+}
+
+.title-container h2 {
+font-family: serif;
+font-size: 28px;
+text-transform: uppercase;
+color: rgba(255, 255, 255, 0.5);
+
+}
+
+.line {
+flex: 1;
+height: 1px;
+background: rgba(255, 255, 255, 0.5);
+max-width: 200px;
+}
+
+.diamond {
+color: #b3a52c;
+opacity: 0.8;
+
+}
+
+
+footer
+{
+  background-color: #1A2B47;
+  padding: 40px 0;
+  margin-top: 60px;
+  display: flex;
+  justify-content: center;
+  color: #ffffff;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+.moldura{
+    background-image: url(https://wallpaper.forfun.com/fetch/94/94bdf64bb88e84464561f1b7c6081684.jpeg?w=2500);
+    background-size: cover;
+    background-position: center;
+    
+
+    border: 2px solid #111e31;
+    border-radius: 10px;
+    padding: 90px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.moldura p{
+    font-size: 25px;
+    text-align: left;
+    align-items: center;
+    justify-content: center;
+}
+   
+
+
+
+
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+
+   <!--Inicio do header-->
+<header>
+  <div class="logo">
+    <a href="site.html" target="_blank"><img src="https://www.pngmart.com/files/3/Lord-of-The-Rings-Logo-PNG-File.png" width="220px" height="65px" alt="Logo"></a>
+  </div>
+  
+  <!-- Botão Hambúrguer (aparece apenas no celular) -->
+  <div class="header-right">
+  <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+  </div>
+  
+  <nav class="menu" id="menu">
+      <ul class="opcoes">
+          <li><a href="site.html">Home</a></li>
+          <li><a href="http://127.0.0.1:5500/pages/site.html#TerraMedia">Sobre</a></li>
+          <li><a href="http://127.0.0.1:5500/pages/site.html#TerraMedia">Enciclopédia</a></li>
+          <li><a href="obras.html">Obras</a></li>
+          <li><a href="filmes2.html">filmes</a></li>
+          <li><a href="jogos.html">Jogos</a></li>
+      </ul>
+
+      <div class="login">
+          <a href="login.html"><button class="btn-login" target="_blank">Entrar</button></a>
+          <a href="cadastro.html"><button class="btn-cadastro" target="_blank">Cadastre-se</button></a>
+      </div>
+      <!--PARTE DE MENSAGEM LOGIN-->
+      <div id="msg-logado" style="display: none;">
+        <h2>Bem-vindo, <span id="nome-usuario"></span>!</h2>
+    </div>
+    <!--ACIMA PARTE DE MENSAGEM LOGIN-->
+  </nav>
+</div>
+</header>
+
+
+    <section class="moldura">
+    
+    <h1>ORDEM DOS FILMES</h1>
+    <p>Confira a ordem da adaptações cinematográficas de O Senhor dos Anéis e O Hobbit</p>
+</section>
+    
+   <div class="title-container">
+        <span class="line"></span>
+        <span class="diamond">✧✧✧</span>
+      
+        <h2>"O SENHOR DOS ANEIS (FILMES)"</h2>
+      
+        <span class="diamond">✧✧✧</span>
+        <span class="line">✧</span>
+      </div>
+    <div class="container">
+    <div class="foto">
+        <a href="https://www.primevideo.com/detail?gti=amzn1.dv.gti.84a9f6d5-bc3f-73a3-e41f-a82b4ff83e67&irclickid=54bcf3aaN435b11f1ab12ef828db6289&ref=dvm_ass_acm_xx_mf_s_imp_54bcf3aaN435b11f1ab12ef828db6289&irgwc=1&afsrc=1" target="_blank">
+        <img src="https://th.bing.com/th/id/R.cdf6b1cea40f0f6b97dd75673a9dc3f2?rik=r6E4sJ12Oz%2bBBA&riu=http%3a%2f%2fbr.web.img3.acsta.net%2fmedias%2fnmedia%2f18%2f92%2f91%2f32%2f20224832.jpg&ehk=RUj44Sh2FpGHLd0Hxh9fmLNrCU1kn%2bf0AxWDyl7Ljl4%3d&risl=&pid=ImgRaw&r=0" alt="" > 
+        <p> 1. O SENHOR DOS ANÉIS: A SOCIEDADE DO ANEL</p> </a>
+    </div>
+    
+    <div class="foto">
+        <a href="https://www.primevideo.com/detail?gti=amzn1.dv.gti.a2a9f6ce-d700-f70b-88bf-54f0968a48d5&irclickid=54bcf3aaN435b11f1ab12ef828db6289&ref=dvm_ass_acm_xx_mf_s_imp_54bcf3aaN435b11f1ab12ef828db6289&irgwc=1&afsrc=1" target="_blank">
+        <img src="https://br.web.img2.acsta.net/medias/nmedia/18/92/34/89/20194741.jpg"  alt="">
+        <p>2. O SENHOR DOS ANÉIS: AS DUAS TORRES</p></a>
+    </div>
+    <div class="foto">
+        <a href="https://www.primevideo.com/detail?gti=amzn1.dv.gti.096a714d-6da9-4205-a118-3fb77fbaa003&irclickid=54bcf3aaN435b11f1ab12ef828db6289&ref=dvm_ass_acm_xx_mf_s_imp_54bcf3aaN435b11f1ab12ef828db6289&irgwc=1&afsrc=1" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/pt/0/0d/EsdlaIII.jpg"  alt="">
+        <p>3.O SENHOR DOS ANÉIS: O RETORNO DO REI</p></a>
+    </div>
+    </div>
+
+    <div class="title-container">
+        <span class="line"></span>
+        <span class="diamond">✧</span>
+      
+        <h2>Serie</h2>
+      
+        <span class="diamond">✧</span>
+        <span class="line"></span>
+      </div>
+    
+    <div class="container1">
+    <div class="foto-serie">
+        <a href="https://www.primevideo.com/-/pt_PT/detail/O-Senhor-dos-An%C3%A9is-Os-An%C3%A9is-de-Poder/0TUVXIO58IUNEPNBF8363Z7YGL" target="_blank">
+    <img src="https://m.media-amazon.com/images/S/pv-target-images/bb6167717c7a918c1db2bac52234f191024624dcdb41e382a2041959898d789c.jpg" alt="" >
+    <p class="txt-serie">O SENHOR DOS ANÉIS: ANÉIS DO PODER 2 Temporadas</p></a>
+    </div>
+
+    </div>
+    <div class="title-container">
+        <span class="line"></span>
+        <span class="diamond">✧✧✧</span>
+      
+        <h2>"FILMES O HOBBIT"</h2>
+      
+        <span class="diamond">✧✧✧</span>
+        <span class="line">✧</span>
+      </div>
+
+
+      
+    <div class="container">
+    <div class="foto">
+        <a href="https://www.hbomax.com/br/pt/movies/o-senhor-dos-aneis-i-a-sociedade-do-anel-versao-estendida/fb9f961f-6302-4776-91d7-f1b7a69fb61d?utm_source=universal_search" target="_blank">
+        <img src="https://m.media-amazon.com/images/I/81arD48HpRL._AC_UF894,1000_QL80_.jpg" alt="PRIMEIRO FILME DE O HOBBIT" > 
+        <p> 1. O HOBBIT: UMA JORNADA INESPERADA</p></a>
+    </div>
+    
+    <div class="foto">
+        <a href="https://www.primevideo.com/detail?gti=amzn1.dv.gti.96a9f6e0-1128-c70c-e520-1986b41e8a1d&irclickid=54bcf3aaN435b11f1ab12ef828db6289&ref=dvm_ass_acm_xx_mf_s_imp_54bcf3aaN435b11f1ab12ef828db6289&irgwc=1&afsrc=1" target="_blank">
+        <img src="https://www.cafecomfilme.com.br/media/k2/items/cache/aea5c600812e38ee4c4961dac8d03147_XL.jpg?t=20141214_001034"  alt="">
+        <p>2. O HOBBIT: A DESOLAÇÃO DE SMAUG</p></a>
+    </div>
+    <div class="foto">
+        <a href="https://www.primevideo.com/detail?gti=amzn1.dv.gti.36a9f6ce-5fb5-389b-e172-da7a4d4e1865&irclickid=54bcf3aaN435b11f1ab12ef828db6289&ref=dvm_ass_acm_xx_mf_s_imp_54bcf3aaN435b11f1ab12ef828db6289&irgwc=1&afsrc=1" target="_blank">
+        <img src="https://cinemacomrapadura.com.br/imagens/2014/10/20141007-the-hobbit-the-battle-of-the-five-armies-poster-bilbo.jpg"  alt="">
+        <p>3.O HOBBIT: A BATALHA DOS CINCO EXERCITOS</p></a>
+    </div>
+     </div>
+    <footer>TERRA MÉDIA © Todos os direitos reservados - 2026 </footer>
+   
+</body>
+</html>

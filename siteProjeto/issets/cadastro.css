@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body
+{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Roboto", sans-serif;
+    background-image: url(../img/mapa-editado.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+.formulario
+{
+    background-color: #fff;
+    padding: 25px;
+    width: 300px;
+    border-radius: 10px;
+    border: 1px  solid #ccc;
+}
+.formulario h2
+{
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+.formulario label
+{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.formulario input
+{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+.formulario input:focus
+{
+    outline: none;
+    border-color: rgb(138, 184, 202);
+}
+.formulario button
+{
+    padding: 10px;
+    background-color: rgb(138, 184, 202);
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    color: #fff;
+}
+.conteiner
+{
+    width: 860px;
+    height: 500px;
+    display: flex;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px;
+}
+.imagem
+{
+    width: 50%;
+    background-image: url(../img/hobbit.jpg);
+
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: right;
+
+    
+
+}
+.form
+{
+    width: 50%;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button:hover
+{
+background-color: rgb(146, 100, 167);
+}
+.imagem button
+{
+    padding: 10px;
+    width: 10px;
+    background-color: rgb(138, 184, 202);
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    color: #fff;
+    justify-content: center;
+    align-items: center;
+}

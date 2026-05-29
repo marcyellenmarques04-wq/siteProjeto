@@ -1,0 +1,991 @@
+* {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  outline: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F5F1E3;
+  color: #2C3E50;
+  font-family: 'Georgia', serif;
+  margin: 0;
+  padding: 0;
+  font-size: larger;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ========== HEADER E MENU RESPONSIVO ========== */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1A2B47;
+  padding: 0 5%;
+  position: fixed;
+  top: 0;
+  z-index: 9;
+  height: 80px;
+  width: 100%;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  z-index: 10;
+}
+
+.logo img {
+  height: 55px;
+  width: auto;
+  transition: all 0.3s ease;
+}
+
+/* Container do lado direito */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Menu normal (desktop) */
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.opcoes {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 20px;
+}
+
+.opcoes a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 15px;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.opcoes a:hover {
+  color: #b3a52cd9;
+  cursor: pointer;
+  border: 1px solid #b3a52cd9;
+  border-radius: 5px;
+}
+
+.login {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-login, .btn-cadastro {
+  background-color: #3B5323;
+  color: rgb(225, 231, 225);
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.btn-login:hover, .btn-cadastro:hover {
+  background-color: #4a6b2f;
+  transform: scale(1.05);
+}
+
+/* ========== BOTÃO HAMBÚRGUER ========== */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  z-index: 10;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 30px;
+  height: 3px;
+  background-color: white;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+/* Animação do hambúrguer quando ativo */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -6px);
+}
+
+/* ========== RESPONSIVIDADE DO MENU (Para celular) ========== */
+@media (max-width: 900px) {
+  header {
+      padding: 0 20px;
+      height: 70px;
+  }
+  
+  .logo img {
+      height: 40px;
+  }
+  
+  /* Mostra o botão hambúrguer */
+  .hamburger {
+      display: flex;
+  }
+  
+  /* Menu escondido inicialmente */
+  .menu {
+      position: fixed;
+      top: 70px;
+      right: -100%;
+      width: 280px;
+      height: calc(100vh - 70px);
+      background-color: #1A2B47;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      padding: 40px 20px;
+      transition: right 0.3s ease;
+      gap: 30px;
+      box-shadow: -5px 0 15px rgba(0,0,0,0.3);
+      z-index: 99;
+  }
+  
+  /* Menu aberto */
+  .menu.active {
+      right: 0;
+  }
+  
+  /* Opções em coluna */
+  .opcoes {
+      flex-direction: column;
+      width: 100%;
+      gap: 15px;
+  }
+  
+  .opcoes li {
+      width: 100%;
+      text-align: center;
+  }
+  
+  .opcoes a {
+      display: block;
+      padding: 12px;
+      font-size: 1.1rem;
+  }
+  
+  /* Botões de login lado a lado  */
+  .login {
+      flex-direction: row;
+      width: 100%;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 20px;
+  }
+  
+  .btn-login, .btn-cadastro {
+      padding: 0.7rem 1.2rem;
+      font-size: 0.9rem;
+      white-space: nowrap;
+  }
+}
+
+/* Celular pequeno */
+@media (max-width: 480px) {
+  header {
+      height: 65px;
+  }
+  
+  .logo img {
+      height: 30px;
+  }
+  
+  .menu {
+      width: 100%;
+      right: -100%;
+  }
+  
+  /* No celular pequeno, botões viram coluna */
+  .login {
+      flex-direction: column;
+      width: 100%;
+      gap: 12px;
+  }
+  
+  .btn-login, .btn-cadastro {
+      width: 80%;
+      padding: 0.7rem 1rem;
+  }
+}
+
+/* ========== DEMAIS SEÇÕES ========== */
+
+.home {
+  width: 100%;
+  background-color: #000;
+  height: calc(100vh - 80px);
+  background-image: url(../img/hobbit.jpg);
+  transition: 1s;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  padding-left: 10%;
+}
+
+.texto {
+  justify-content: left;
+  align-items: left;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.home h1 {
+  color: #ffffff;
+  font-size: 54px;
+}
+
+.home p {
+  color: #ffffff;
+  font-size: 24px;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.botao {
+  cursor: pointer;
+  background-color: #41471A;
+  border-radius: 4px;
+  padding: 14px;
+  font-size: 18px;
+  font-weight: bold;
+  transition: 0.9s;
+  color: #ffffff;
+}
+
+.botao:hover {
+  transform: scale(1.1);
+}
+
+.home a {
+  text-decoration: none;
+  color: #181818;
+}
+
+/* Seção Sobre */
+.sobre {
+  width: 100%;
+  padding-left: 10%;
+  padding-right: 10%;
+  padding-bottom: 80px;
+  padding-top: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #FFFFFF;
+}
+
+.sobre div {
+  max-width: 50%;
+  padding-right: 40px;
+}
+
+.sobre img {
+  max-width: 450px;
+  border-radius: 8px;
+}
+
+.sobre div h2 {
+  font-size: 32px;
+  margin-bottom: 14px;
+}
+
+.sobre p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* TerraMedia */
+.TerraMedia {
+  background-image: url(https://i.pinimg.com/originals/d7/16/1e/d7161e2b9830a4e4c742f25abe58910e.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.TerraMedia h2 {
+  padding: 14px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.TerraMedia p {
+  text-align: center;
+}
+
+.t {
+  color: #ffffff;
+}
+
+.galeria-terra-media {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 40px;
+}
+
+.flip-container {
+  width: 250px;
+  height: 350px;
+  perspective: 1000px;
+}
+
+.flip-container input[type="checkbox"] {
+  display: none;
+}
+
+.flipper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-style: preserve-3d;
+  display: block;
+  cursor: pointer;
+}
+
+.flip-container input:checked + .flipper {
+  transform: rotateY(180deg);
+}
+
+.front, .back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.back {
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(5px);
+  color: #1A2B47;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+  transform: rotateY(180deg);
+  border: 2px solid #C0C0C0;
+  box-sizing: border-box;
+}
+
+.front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+footer{
+  background-color: #1A2B47;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  width: 100%;
+}
+/* AO PASSAR O MOUSE EM CIMA DO FLIPCARD APARECE UMA MENSAGEM*/
+
+.flip-container {
+  position: relative;
+}
+
+/* mensagem de "Clique para saber mais" */
+.front::after {
+  content: "Clique para saber mais"; 
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%) translateY(10px);
+  background-color: rgba(0, 0, 0, 0.7); /* Fundo preto semi-transparente */
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-family: sans-serif;
+  opacity: 0; 
+  
+  pointer-events: none; 
+  white-space: nowrap;
+  z-index: 10;
+}
+
+/*  mensagem vai aparecer quando o mouse passar por cima do card */
+.flip-container:hover .front::after {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+
+.flip-container input:checked + .flipper .front::after {
+  display: none;
+}
+/*fim  do flip*/
+
+/*começo de frases aleatorias*/
+.balao-frase {
+  transition: opacity 0.5s ease-in-out;
+  margin-top: 20px;
+  text-align: center;
+  font-style: italic;
+  font-size: 1.3rem;
+  color: white;
+  min-height: 80px;
+  padding: 70px;
+}
+
+
+
+
+/* Carrossel Raças */
+:root {
+  --gold: #d4af37;
+  --bg: #1A2B47;
+  --gap: 20px;
+}
+
+.racas {
+  background-color: var(--bg);
+  font-family: 'Georgia', serif;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url(https://wallpapers.com/images/hd/lord-of-the-rings-wallpaper-collection-with-hd-wallpaper-image-b0t7g4oh77s13mxr.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.carousel-wrapper {
+  width: 95%;
+  max-width: 1200px;
+  position: relative;
+}
+
+.carousel {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  gap: var(--gap);
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.race {
+  min-width: calc((100% / 3) - (var(--gap) * 2 / 3));
+  height: 500px;
+  scroll-snap-align: start;
+  display: flex;
+  align-items: flex-end;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent), #333;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+
+
+
+}
+
+#elfos {
+  background-image: url(https://i.pinimg.com/736x/cb/0b/69/cb0b69965d702384601af7ba738c4169.jpg);
+}
+
+#homens {
+  background-image: url(https://i.pinimg.com/736x/36/28/96/36289687f1a3625d41824b41dcb03132.jpg);
+}
+
+#anoes {
+  background-image: url(https://i.pinimg.com/736x/9d/61/b4/9d61b4c6f46b7f293dbbde03a8721f05.jpg);
+}
+
+#hobbits {
+  background-image: url(https://i.pinimg.com/736x/3c/01/0d/3c010d0feca44707cb2bb6d10a9e6f0e.jpg);
+}
+
+#magos {
+  background-image: url(https://i.pinimg.com/736x/7b/b1/d4/7bb1d4024f46211de5fb50873dfe557a.jpg);
+}
+
+#orcs {
+  background-image: url(https://ae01.alicdn.com/kf/Sa0f9a9e654a549988d8121642b6c0b3a2.jpg);
+}
+
+.visual {
+  padding: 20px;
+  color: #1A2B47;
+  background-color: rgba(240, 248, 255, 0.9);
+  width: 100%;
+}
+
+.visual h2 {
+  margin: 5px 0;
+  font-size: 1.5rem;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.title-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  color: #fff;
+  background: linear-gradient(to right, transparent);
+  padding: 30px;
+  text-align: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border: none;
+}
+
+.title-container h2 {
+  font-family: serif;
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.diamond {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.prev {
+  left: -25px;
+}
+
+.next {
+  right: -25px;
+}
+/* Carrossel sessoes */
+
+
+:root {
+  --gold: #d4af37;
+  --bg: #1a1a1a;
+}
+
+.sessao {
+  background-image: url(https://i.pinimg.com/originals/d7/16/1e/d7161e2b9830a4e4c742f25abe58910e.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  
+  font-family: 'Georgia', serif;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.carousel-wrapper {
+  width: 90%;
+  max-width: 1200px;
+  position: relative;
+}
+
+.carousel {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  border-radius: 15px;
+  gap: 20px;
+}
+
+/* Esconde a barra de rolagem */
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  min-width: calc((100% - 40px) / 3);
+  height: 500px;
+  scroll-snap-align: center;
+  display: flex;
+  align-items: flex-end;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  background-size: cover;
+  background-position: center;
+  border-radius: 90% 90% 5% 5%;
+  border: solid 2px var(--gold);
+  
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background-size: cover;
+  background-position: center;
+}
+
+
+
+
+
+
+#obras { background-image: url(https://i.pinimg.com/736x/e7/a7/97/e7a797a5a3834ad52bedd565bf33df72.jpg); }
+#filmes { background-image: url(https://i.pinimg.com/1200x/12/f0/8c/12f08c35f73850d983e0158781957e9b.jpg); }
+#jogos { background-image: url(https://i.pinimg.com/736x/76/21/4e/76214e4c3460b85fc0f90cb0d6a0eee3.jpg); }
+#quiz { background-image: url(https://i.pinimg.com/736x/a1/1f/48/a11f48ed337addc331112033a9fcec69.jpg); }
+#jogo-da-memoria { background-image: url(https://i.pinimg.com/736x/8c/45/35/8c4535d139462980a00821e302dee9ee.jpg); }
+
+
+.content {
+  padding: 10px;
+  width: 100%;
+  color: #3B5323;
+  background-color: aliceblue;
+  background-size: cover;
+  border-radius: 0% 90% 5% 5%;
+  border: solid 2px var(--gold);
+}
+
+.content span {
+  color: var(--bg); /* ou um ton de azul  #2C3E50*/
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+}
+
+.content h2 {
+  margin: 10px 0;
+  font-size: 2.5rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+  
+}
+
+.content p {
+  margin-top: 15px;
+  opacity: 1;
+  line-height: 1.4;
+}
+
+.carousel-nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.carousel-nav a {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #555;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.carousel-nav a:hover {
+  background: var(--gold);
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.4);
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  z-index: 10;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.arrow:hover { background: rgba(0, 0, 0, 0.8); transform: translateY(-50%) scale(1.1); }
+.prev { left: 10px; }
+.next { right: 10px; }
+
+
+
+
+
+/* Carrossel sessoes*/
+
+
+
+
+
+@keyframes impacto {
+  0% {
+      transform: scale(1);
+  }
+  50% {
+      transform: scale(0.9);
+      box-shadow: 0 0 30px #d4af37;
+  }
+  100% {
+      transform: scale(1);
+  }
+}
+
+#btn-gandalf:active {
+  animation: impacto 0.2s ease-in-out;
+}
+
+/* ========== RESPONSIVIDADE GERAL DAS SEÇÕES ========== */
+
+@media (max-width: 768px) {
+  .home {
+      padding-left: 5%;
+      padding-right: 5%;
+      justify-content: center;
+      text-align: center;
+  }
+  
+  .home h1 {
+      font-size: 32px;
+  }
+  
+  .home p {
+      font-size: 18px;
+  }
+  
+  .texto {
+      align-items: center;
+  }
+  
+  .sobre {
+      flex-direction: column;
+      padding: 40px 5%;
+      text-align: center;
+  }
+  
+  .sobre div {
+      max-width: 100%;
+      padding-right: 0;
+      margin-bottom: 30px;
+  }
+  
+  .sobre img {
+      max-width: 100%;
+      height: auto;
+  }
+  
+  .projetos img {
+      width: 45%;
+      margin-bottom: 10px;
+  }
+  
+  .galeria-terra-media {
+      padding: 20px 10px;
+  }
+  
+  .flip-container {
+      width: 100%;
+      max-width: 300px;
+  }
+  
+  .race-card {
+      min-width: 100%;
+  }
+  
+  .carousel-wrapper {
+      max-width: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home h1 {
+      font-size: 28px;
+  }
+  
+  .projetos img {
+      width: 95%;
+  }
+  
+  .btn-login, .btn-cadastro {
+      padding: 0.8rem 1rem;
+  }
+}
+/*responsividade mobile do carrossel*/
+/* ===================================
+   RESPONSIVIDADE DOS CARROSSÉIS
+=================================== */
+
+/* TABLET */
+@media (max-width: 1024px){
+
+  .card,
+  .race{
+      min-width: calc((100% - 20px) / 2);
+      height: 420px;
+  }
+
+  .content h2{
+      font-size: 2rem;
+  }
+
+  .title-container h2{
+      font-size: 22px;
+  }
+}
+
+
+/* CELULAR */
+@media (max-width: 768px){
+
+  .sessao,
+  .racas{
+      height: auto;
+      padding: 60px 0;
+  }
+
+  .carousel-wrapper{
+      width: 95%;
+      max-width: 100%;
+  }
+
+  .carousel{
+      gap: 15px;
+      padding: 10px;
+      scroll-padding-left: 10px;
+  }
+
+  .card,
+  .race{
+      min-width: 100%;
+      height: 380px;
+      border-radius: 40px 40px 10px 10px;
+  }
+
+  .content{
+      border-radius: 0 40px 10px 10px;
+      padding: 15px;
+  }
+
+  .content h2{
+      font-size: 1.8rem;
+  }
+
+  .content span{
+      font-size: 0.7rem;
+  }
+
+  .content p{
+      font-size: 0.95rem;
+  }
+
+  .title-container{
+      padding: 20px 10px;
+      gap: 10px;
+  }
+
+  .title-container h2{
+      font-size: 18px;
+      letter-spacing: 1px;
+  }
+
+  .arrow{
+      width: 35px;
+      height: 35px;
+      font-size: 1rem;
+  }
+
+  .prev{
+      left: 5px;
+  }
+
+  .next{
+      right: 5px;
+  }
+}
+
+
+/* CELULAR PEQUENO */
+@media (max-width: 480px){
+
+  .card,
+  .race{
+      height: 320px;
+  }
+
+  .content h2{
+      font-size: 1.5rem;
+  }
+
+  .content p{
+      font-size: 0.85rem;
+  }
+
+  .title-container h2{
+      font-size: 15px;
+  }
+
+  .arrow{
+      width: 30px;
+      height: 30px;
+  }
+}

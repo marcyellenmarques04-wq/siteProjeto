@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../issets/login.css">
+</head>
+<body>
+    <div class="conteiner">
+        
+        <div class="form">
+            <form id="form" class="formulario">
+            <h2>Faça login com sua conta</h2>
+
+            <label class="titulo">Email: </label>
+            <input class="input" type="email" name= "email" placeholder="Digite seu e-mail...">
+
+            <label class="titulo">Senha: </label> 
+            <input  class="input" type="password" name= "senha" placeholder="Digite sua senha...">
+           
+            <a href="recuperar-senha.html">Esqueceu sua senha?</a>
+    
+            <button class="log-botao" type="submit" value="Enviar">Enviar</button>
+            <br>
+            <a href="cadastro.html">Não tem uma conta? Cadastre-se</a>
+            </form>
+        </div>
+        <div class="imagem"><img src="" alt="">
+            <p>"Aquele que quebra uma coisa para descobrir o que ela é, deixou o caminho da sabedoria." <br>
+                — Gandalf
+            </p>
+            <p class="b">"Nem tudo que reluz é ouro, nem todos os que vagueiam estão perdidos." <br>
+                —— Bilbo Baggins
+            </p>
+        </div>
+    </div>
+
+   <script>
+
+
+
+document.getElementById("form")
+.addEventListener("submit", async function(e){
+
+    e.preventDefault();
+
+    const formData = new FormData(this);
+
+    try{
+
+        const resposta = await fetch("logar.php",{
+
+            method: "POST",
+            body: formData
+
+        });
+
+        const dados = await resposta.json();
+
+        if(dados.success){
+
+            localStorage.setItem("usuarioLogado", dados.nome);
+
+            localStorage.setItem("emailUsuario", dados.email);
+
+            window.location.href = "site.html";
+
+        }else{
+
+            alert(dados.message);
+
+        }
+
+    }catch(erro){
+
+        console.log(erro);
+
+    }
+
+});
+
+
+</script>
+</body>
+</html>

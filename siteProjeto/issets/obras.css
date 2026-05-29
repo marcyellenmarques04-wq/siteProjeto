@@ -1,0 +1,205 @@
+.skin{
+    background-image: url(https://i.pinimg.com/originals/d7/16/1e/d7161e2b9830a4e4c742f25abe58910e.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.titulo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    margin-top: 90px;
+    margin-bottom: 10px;
+    font-family: Oleo Script,  system-ui;
+    font-size: 50px;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+.livros{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.bloco1{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background-color: #E8E5D7;
+    border: 1px solid #d6b032;
+    border-radius: 35px;
+    margin-top: 80px;
+    padding: 45px 55px;
+    transition: 0.3s;
+}
+
+.bloco1:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.foto{
+    width: 140px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.conteudo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 700px;
+}
+
+.conteudo h3{
+    color: #1A2B47;
+    font-size: 28px;
+    margin-bottom: 15px;
+    font-family: Georgia, serif;
+}
+
+.resumo{
+    font-size: 24px;
+    line-height: 1.6;
+    color: #1A2B47;
+    margin-bottom: 22px;
+}
+
+.botao{
+    width: fit-content;
+    padding: 14px 28px;
+    border-radius: 30px;
+    background-color: #D4AF37;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.botao:hover{
+    background-color: #b99627;
+
+    transform: scale(1.03);
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+/* Tablets */
+@media (max-width: 1024px){
+
+    .livros{
+        width: 90%;
+    }
+
+    .bloco1{
+        padding: 35px;
+        gap: 25px;
+    }
+
+    .resumo{
+        font-size: 20px;
+    }
+
+    .conteudo h3{
+        font-size: 24px;
+    }
+
+    .titulo{
+        font-size: 42px;
+        text-align: center;
+        padding: 0 20px;
+    }
+}
+
+
+/* Celulares */
+@media (max-width: 768px){
+
+    .titulo{
+        font-size: 32px;
+        text-align: center;
+        line-height: 1.3;
+        padding: 0 15px;
+    }
+
+    .livros{
+        width: 92%;
+        gap: 25px;
+    }
+
+    .bloco1{
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 20px;
+        margin-top: 30px;
+        gap: 20px;
+        border-radius: 25px;
+    }
+
+    .foto{
+        width: 180px;
+        height: 260px;
+    }
+
+    .conteudo{
+        max-width: 100%;
+        align-items: center;
+    }
+
+    .conteudo h3{
+        font-size: 24px;
+    }
+
+    .resumo{
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+    .botao{
+        width: 100%;
+        max-width: 250px;
+        text-align: center;
+        font-size: 15px;
+    }
+}
+
+
+/* Celulares pequenos */
+@media (max-width: 480px){
+
+    .titulo{
+        font-size: 26px;
+        margin-top: 110px;
+    }
+
+    .foto{
+        width: 150px;
+        height: 220px;
+    }
+
+    .conteudo h3{
+        font-size: 21px;
+    }
+
+    .resumo{
+        font-size: 16px;
+    }
+
+    .bloco1{
+        padding: 20px 15px;
+    }
+
+    .botao{
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}

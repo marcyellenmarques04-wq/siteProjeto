@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oleo+Script:wght@400;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*
+{
+    border: 0;
+    padding: 0;
+    margin: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+  background-color: #2C3E50;
+  margin: 0;
+  padding: 0;
+  font-family: 'Georgia', serif;
+  font-size: large;
+}
+
+html
+{
+  scroll-behavior: smooth;
+}
+
+.titulo
+{
+display: flex;
+justify-content: center;
+align-items: center;
+font-family: "Oleo Script", cursive;
+color: #d6b032;
+font-size: 32px;
+padding-top: 50px;
+padding-bottom: 40px ;
+padding-top: 90px ;
+
+}
+.texto{
+    color: #d6b032;
+}
+.games-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+
+.bloco1 
+{
+background: #1c1c1c; /* #1c1c1c*/
+color: white;
+padding: 15px;
+border-radius: 10px;
+display: flex;
+flex-direction: column; /* ISSO GARANTE VERTICAL */
+gap: 10px;
+margin: 50px auto;
+width: 90%;
+padding: 20px;
+border: #d6b032 solid 1px;
+  
+}
+
+.bloco1 img {
+  width: 100%;
+  border-radius: 8px;
+}
+.bloco1:hover{
+  border-color: aliceblue;
+}
+  

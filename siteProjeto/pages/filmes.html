@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>filmes</title>
+    <style>
+        
+        *{
+            border: 0;
+            padding: 0;
+            margin: 0;
+            outline: 0;
+            box-sizing: border-box;
+        }
+        html{
+            scroll-behavior: smooth;
+            margin: 0;
+        }
+        body{
+            background-color: #1A2B47;
+            font-family: serif;
+            color: #ffffff;
+            
+        }
+        h1{
+            text-align: center;
+            padding: 40px;
+        }
+        p
+        {
+         color: #ecf0f1;
+        font-size: 18px;
+        text-align: center;
+        margin-top: 15px;
+        max-width: 300px;
+        transition: color 0.3s ease;
+        line-height: 1.4;
+        
+        }
+        .container{
+            display: flex;
+            justify-content: center;
+            align-items: flex-start; /*alinhar no topo*/
+            gap: 30px;
+            flex-wrap: wrap; /*ajuda na responsividade*/
+            padding: 20px;
+            
+        }
+        .foto, .foto-serie{
+           display: flex;
+           flex-direction: column;
+           align-items: center;
+           gap: 30px;
+           padding: 40px;
+           cursor: pointer;
+           transition: border-color 0.3s ease;
+            
+        }
+
+        .foto img {
+        width: 300px;
+        height: 430px;
+        border-radius: 5px;
+        border: 4px solid #ffffff; /* cor e espessura da borda*/
+        transition: border-color 0.3s ease; /*transição  */
+        object-fit: cover;
+    }
+    .foto-serie img{
+             width: 590px;
+             height: 350px;
+            border-radius: 5px;
+            border: 2px solid grey;
+            transition: border-color 0.3s ease;
+            object-fit: cover;
+    }
+
+    
+    
+
+    .foto-serie img:hover, .foto:hover img {
+        border-color: #b3a52cd9; 
+    }
+    .foto:hover p, .foto-serie:hover p {
+        color:#b3a52cd9; 
+        align-items: center;
+    }
+    .title-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: #2C3E50;
+    background: linear-gradient(to right, transparent);
+    padding: 30px;
+
+
+}
+
+.title-container h2 {
+font-family: serif;
+font-size: 28px;
+text-transform: uppercase;
+color: rgba(255, 255, 255, 0.5);
+
+}
+
+.line {
+flex: 1;
+height: 1px;
+background: rgba(255, 255, 255, 0.5);
+max-width: 200px;
+}
+
+.diamond {
+color: #b3a52c;
+opacity: 0.8;
+
+}
+
+
+footer
+{
+  background-color: #111e31;
+  padding: 40px 0;
+  margin-top: 60px;
+  display: flex;
+  justify-content: center;
+  color: #ffffff;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+.moldura{
+    background-image: url(https://images5.alphacoders.com/376/376565.jpg);
+    background-position: center;
+    background-size: cover;
+    border: 2px solid #111e31;
+    border-radius: 10px;
+    padding: 90px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.moldura p{
+    font-size: 25px;
+    text-align: left;
+}
+   
+    </style>
+</head>
+<body>
+    <section class="moldura">
+    
+    <h1>ORDEM DOS FILMES</h1>
+    <p>Para quem deseja assistir as adaptações cinematográficas de "O Senhor dos Anéis" e "O Hobbit", aqui está a ordem recomendada:</p>
+</section>
+    
+    <div class="title-container">
+        <span class="line"></span>
+        <span class="diamond">✧✧✧</span>
+      
+        <h2>FILMES O SENHOR DOS ANEIS</h2>
+      
+        <span class="diamond">✧✧✧</span>
+        <span class="line">✧</span>
+      </div>
+    <div class="container">
+    <div class="foto">
+        <img src="https://th.bing.com/th/id/R.cdf6b1cea40f0f6b97dd75673a9dc3f2?rik=r6E4sJ12Oz%2bBBA&riu=http%3a%2f%2fbr.web.img3.acsta.net%2fmedias%2fnmedia%2f18%2f92%2f91%2f32%2f20224832.jpg&ehk=RUj44Sh2FpGHLd0Hxh9fmLNrCU1kn%2bf0AxWDyl7Ljl4%3d&risl=&pid=ImgRaw&r=0" alt="" > 
+        <p> 1. O SENHOR DOS ANÉIS: A SOCIEDADE DO ANEL</p>
+    </div>
+    
+    <div class="foto">
+        <img src="https://br.web.img2.acsta.net/medias/nmedia/18/92/34/89/20194741.jpg"  alt="">
+        <p>2. O SENHOR DOS ANÉIS: AS DUAS TORRES</p>
+    </div>
+    <div class="foto">
+        <img src="https://upload.wikimedia.org/wikipedia/pt/0/0d/EsdlaIII.jpg"  alt="">
+        <p>3.O SENHOR DOS ANÉIS: O RETORNO DO REI</p>
+    </div>
+    </div>
+
+    <div class="title-container">
+        <span class="line"></span>
+        <span class="diamond">✧</span>
+      
+        <h2>Serie</h2>
+      
+        <span class="diamond">✧</span>
+        <span class="line"></span>
+      </div>
+    
+    <div class="container">
+    <div class="foto-serie">
+    <img src="https://m.media-amazon.com/images/S/pv-target-images/bb6167717c7a918c1db2bac52234f191024624dcdb41e382a2041959898d789c.jpg" alt="" > <br>
+    <p>O SENHOR DOS ANÉIS: ANÉIS DO PODER 2 Temporadas</p>
+    </div>
+
+    </div>
+    <div class="title-container">
+        <span class="line"></span>
+        <span class="diamond">✧✧✧</span>
+      
+        <h2>FILMES O HOBBIT</h2>
+      
+        <span class="diamond">✧✧✧</span>
+        <span class="line">✧</span>
+      </div>
+    <div class="container">
+    <div class="foto">
+        <img src="https://4.bp.blogspot.com/-5uCjUHdOb-o/ULkMbf3db4I/AAAAAAAALB8/E6DTnq4nkIY/s1600/o+hobbit+uma+jornada+inesperada+wallpapers.jpg" alt="PRIMEIRO FILME DE O HOBBIT" > 
+        <p> 1. O HOBBIT: UMA JORNADA INESPERADA</p>
+    </div>
+    
+    <div class="foto">
+        <img src="https://br.web.img3.acsta.net/pictures/210/609/21060958_20131126120727606.jpg"  alt="">
+        <p>2. O HOBBIT: A DESOLAÇÃO DE SMAUG</p>
+    </div>
+    <div class="foto">
+        <img src="https://img.elo7.com.br/product/zoom/269233D/poster-o-hobbit-3-a-batalha-dos-cinco-exercitos-lo02-90x60-o-hobbit.jpg"  alt="">
+        <p>3.O HOBBIT: A BATALHA DOS CINCO EXERCITOS</p>
+    </div>
+     </div>
+    <footer>SOCIEDADE DO ANEL  © Todos os direitos reservados - 2026 </footer>
+   
+</body>
+</html>
